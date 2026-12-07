@@ -1,5 +1,3 @@
-# Upgraded-P1S-Screen
-
 # Upgraded P1S Screen
 
 Turn an old phone, iPod or tablet into an X1C-style touchscreen for your Bambu Lab P1S.
